@@ -17,6 +17,6 @@ Replace the default line with the correct one for your platform.
 
 The latter configuration file is called electrodes.config where electrode models are listed. For the moment only DIXI are included by default. You can include your own model ( if different from those included ) by simply appending the requested information. That file contains one line for each electrode model following :
 
-"<Name>": [<nContacts>, <contactLenght>, <contactDiameter>, <interContactDistance 1-2>,<interContactDistance 2-3>, <interContactDistance 3-4>,<interContactDistance 4-5>]
+"Name": [nContacts, ontactLenght, contactDiameter, interContactDistance 1-2,interContactDistance 2-3, interContactDistance 3-4,interContactDistance 4-5]
 
 8. Restart 3DSlicer
