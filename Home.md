@@ -9,9 +9,9 @@
 6. After reloading the modules should be listed under the "Modules:" list.
 7. Depending on your platform (e.g. Macos, Linux or Windows) you should modify the configuration file. This file is located under ContactPositionEstimator/Config/. There you'll find 2 configuration files. The former is deeto.config that contains a the path to the stand-alone version of the segmentation algorithm (ie DEETO). This needs to be modified in order to point to the correct version of the exectuable for your platform. Possible values are
 
-{"deeto":"DeetoS/deeto-static-linux64"} => default value
-{"deeto":"DeetoS/deeto-macos-static"} => use this for mac os
-{"deeto":"DeetoS/deeto-win64-static-vs2015.exe"} => use this for windows
+1. {"deeto":"DeetoS/deeto-static-linux64"} => default value
+2. {"deeto":"DeetoS/deeto-macos-static"} => use this for mac os
+3. {"deeto":"DeetoS/deeto-win64-static-vs2015.exe"} => use this for windows
 
 Replace the default line with the correct one for your platform.
 
