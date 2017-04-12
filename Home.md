@@ -11,7 +11,7 @@
 
 1. {"deeto":"DeetoS/deeto-static-linux64"} => default value
 2. {"deeto":"DeetoS/deeto-macos-static"} => use this for mac os
-3. {"deeto":"DeetoS/deeto-win64-static-vs2015.exe"} => use this for windows
+3. {"deeto":"DeetoS/deeto-winx64-static-vs2015.exe"} => use this for windows
 
 Replace the default line with the correct one for your platform.
 
