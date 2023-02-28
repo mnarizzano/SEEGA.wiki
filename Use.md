@@ -5,7 +5,9 @@ These are 5 tutorial videos that show how SEEGA works.
 The first video is the prerequisite video that help you to set up 3DSlicer with the right extensions and configuration for the other modules to work fine
 
 
-Uploading prerequisite.mp4…
+
+https://user-images.githubusercontent.com/33806722/221995404-0be2930b-f3fd-4818-878e-ffceb46afdd7.mp4
+
 
 
 
@@ -26,7 +28,10 @@ https://user-images.githubusercontent.com/33806722/221994600-56685910-3600-4015-
 The third video is called **Brain Zone Detector** that from the recon file we got from the first module, it is used to generate more data and display the output in the description of each element of recon
 
 
-Uploading brainzone.mp4…
+
+https://user-images.githubusercontent.com/33806722/221995850-b3a83650-cfd4-46e4-babf-ef06dfc99dc6.mp4
+
+
 
 
 
