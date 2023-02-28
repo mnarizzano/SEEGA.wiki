@@ -1,4 +1,5 @@
 # Video Tutorial
+
 These are 5 tutorial videos that show how SEEGA works.
 
 ## Prerequisite
