@@ -1,4 +1,3 @@
-# Installation Guide
 
 1. get the latest version of the code from http://github.com/mnarizzano/SEEGA
 2. Open 3DSlicer and go to Edit > Application Settings > Modules.
