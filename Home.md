@@ -21,4 +21,4 @@ The latter configuration file is called electrodes.config where electrode models
 
 8. Restart 3DSlicer
 
-https://user-images.githubusercontent.com/5982770/222180694-9eb7ea16-5279-406d-a371-20e83ac24662.mp4
+<img src="https://user-images.githubusercontent.com/5982770/222180694-9eb7ea16-5279-406d-a371-20e83ac24662.mp4"></img>
