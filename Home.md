@@ -20,9 +20,4 @@ The latter configuration file is called electrodes.config where electrode models
 "Name": [nContacts, ontactLenght, contactDiameter, interContactDistance 1-2,interContactDistance 2-3, interContactDistance 3-4,interContactDistance 4-5]
 
 8. Restart 3DSlicer
-
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
-
-<video width="320" height="240" controls>
- <source src="https://user-images.githubusercontent.com/5982770/222180694-9eb7ea16-5279-406d-a371-20e83ac24662.mp4" type="video/mp4">
-</video>
+[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
