@@ -19,3 +19,9 @@ The latter configuration file is called electrodes.config where electrode models
 "Name": [nContacts, ontactLenght, contactDiameter, interContactDistance 1-2,interContactDistance 2-3, interContactDistance 3-4,interContactDistance 4-5]
 
 8. Restart 3DSlicer
+
+## Prerequisite Video Tutorial
+This video is the prerequisite video that help you to set up 3DSlicer with the right extensions and configuration for the other modules to work fine
+
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/mnarizzano/SEEGA/master/docs/tutorials/video/icon/prerequisiteicon.PNG)](https://user-images.githubusercontent.com/33806722/221995404-0be2930b-f3fd-4818-878e-ffceb46afdd7.mp4 "Prerequisite Tutorial")
+
